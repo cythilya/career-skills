@@ -72,7 +72,7 @@ How the positioning strategy is used:
 
 **One resume, several JDs:** no question needed — pair the resume with each JD and
 produce one tailored version per JD. Interview once (the facts are the same person's),
-then run steps 3–7 per JD. Tell the user up front how many versions will be produced.
+then run steps 3–8 per JD. Tell the user up front how many versions will be produced.
 
 **Several resumes:**
 
@@ -93,7 +93,7 @@ JD. Before anything else, ask the user to confirm the pairing:
    can pair with several resumes, and a resume can have no JD.
 3. If there is no JD at all, ask what target role each resume is for instead.
    In the same message, ask for the optional career positioning strategy (see above).
-4. Wait for the answer. Then run steps 1–7 once **per pair**, in the order the user listed.
+4. Wait for the answer. Then run steps 1–8 once **per pair**, in the order the user listed.
    - If the resumes belong to the same person, ask a shared fact (e.g. the English name,
      a project's results) only once and reuse the answer for the other pairs.
 
@@ -101,7 +101,10 @@ JD. Before anything else, ask the user to confirm the pairing:
 
 Read the resume and evaluate it against every rule in `references/principles.md`.
 If a JD is given, also extract its must-have skills, responsibilities, and signals
-(remote, full-stack, cross-border/English, leadership).
+(remote, full-stack, cross-border/English, leadership), then map each one to the resume:
+**covered** (shown with evidence), **hidden** (the user likely has it but the resume
+doesn't show it — ask about it), or **missing** (no sign of it — report it as a gap, never
+add it).
 
 If experience is organized by project, note which job each project belongs to and which
 achievements and numbers it has; missing links become interview questions.
@@ -121,6 +124,10 @@ Use `references/interview-questions.md`.
 - If the resume has no English name, always ask for it in round 1 (in addition to the
   10 questions), since an English resume is produced every time.
 - Tell the user they can answer 「不知道」 or 「略過」 for any question.
+- When the user says there are no numbers, help them find one instead of moving on:
+  before vs. after, how often, how many users / pages / people, time saved, tickets or
+  bugs closed — whatever they can check in dashboards, tickets, PRs, or reports. If they
+  still can't, ask for the concrete contribution (see "Bullet shape" in the principles).
 - Do at most **2 rounds**. After that, rewrite with what you have.
 - If running on a platform with no live user (e.g. a Multica task), post the questions
   to the task thread and stop; resume when answers arrive.
@@ -141,6 +148,8 @@ Key rules (full list in the principles file):
 - **Never fabricate** numbers, achievements, tools, titles, dates, or certificates.
   Use only what the resume and the user's answers provide. If an item has no result
   even after asking, state the contribution clearly instead of inventing a number.
+- Write each bullet as action verb + what was done (and with which technology) + effect
+  (number or concrete contribution).
 - Lead every experience bullet with an active verb (導入、建立、提升、優化、解決),
   never 協助 / 支援.
 - **Organize by achievement, not by project.** If the resume lists experience project by
@@ -149,7 +158,10 @@ Key rules (full list in the principles file):
   Details in the "Achievements, not projects" rule of the principles.
 - Order bullets within each job: technically hard and leadership items first.
 - Trim or connect off-target experience; drop personal info (photo, address, family).
-- Bold 3–5 keywords per section that you want the interviewer to ask about.
+- Bold about 3–5 keywords per section — the topics the user wants to be asked about.
+- With a JD: for skills the user really has, use the JD's wording (e.g. the JD says
+  「前端效能優化」 and the resume says 「加快網頁速度」 → write 「前端效能優化」), but never
+  add a skill or tool the user didn't mention. Put JD-relevant achievements first within each job.
 - Fix formatting: space between Chinese and English, correct capitalization of proper
   nouns (GitHub, JavaScript, TypeScript), full links.
 
@@ -179,7 +191,20 @@ Draft an interview script (面試稿) from the rewritten resume, following the t
 questions, and questions to ask the company. Use only facts from the resume and answers;
 where the user needs to fill in a personal story, mark it 【請補充：…】.
 
-### 7. Deliver
+### 7. Self-check before delivering
+
+Check every output file and fix what fails before writing it out:
+
+1. **Fact trace:** every number, tool, title, company, date, school, and certificate
+   appears in the original resume or the user's answers. Remove or mark
+   【請補充：…】 anything that doesn't — no exceptions for "reasonable" guesses.
+2. **Checklist:** run the Quick checklist (P1–P18) in `references/principles.md` against
+   both resumes. List any item you could not satisfy in 「仍待補強」 in `changes.md`.
+3. **Consistency:** the Chinese and English resumes have the same facts, numbers, and
+   order; with an autobiography, the two versions differ only in the final section.
+4. **Interview script:** every achievement it expands appears in the resume.
+
+### 8. Deliver
 
 Write Markdown files next to the input file if one was given, otherwise in the current
 working directory, under a folder named `resume-output/`.

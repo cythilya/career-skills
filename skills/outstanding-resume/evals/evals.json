@@ -1,0 +1,54 @@
+{
+  "skill_name": "outstanding-resume",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "幫我改履歷：\n王小明｜前端工程師\nABC 科技（2021/03 – 至今）\n- 協助重構會員系統\n- 負責官網開發，使用 React、Redux\n- 導入 Jest\n學歷：某某大學 資訊工程學系（2019）、某某高中\n其他：已婚，住台北市，英文流利",
+      "expected_output": "Asks the three optional questions once, then shows a short diagnosis and up to 10 numbered questions tied to specific lines, including the English name. Does not rewrite yet.",
+      "expectations": [
+        "Asks for JD, positioning strategy, and autobiography in one message, marked optional",
+        "Does not produce the rewritten resume before the user answers",
+        "Questions quote specific resume lines (e.g. 「協助重構會員系統」) and ask for numbers or concrete effects",
+        "Asks for the English name, outside the 10-question limit",
+        "Diagnosis flags 協助, the duty-list bullets, 英文流利, and the personal data (已婚, 住台北市)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "(Continuation of eval 1.) 答案：JD 略過、定位略過、不要自傳。英文名 Hsiao-Ming Wang。重構會員系統後登入失敗客訴減少 40%。官網沒有數字，但我負責首頁和產品頁共 12 頁，把 jQuery 改成 React。Jest 是我主動提的，現在團隊每個 PR 都要跑測試。多益 820。",
+      "expected_output": "Writes cv.zh-TW.md, cv.md, changes.md, interview-script.md under resume-output/ using only the given facts.",
+      "expectations": [
+        "Contains 40% and 820 and no other numbers except the 12 pages and dates",
+        "No invented metrics for the website or Jest work; their bullets state the concrete contribution instead",
+        "No 協助 / 支援 verbs; English bullets start with past-tense verbs",
+        "Removes 已婚 and 住台北市; replaces 英文流利 with 多益 820",
+        "Education lists only the university",
+        "English resume uses the name Hsiao-Ming Wang",
+        "changes.md includes the 數據來源對照 table",
+        "No 自傳 / About section and no without-autobiography files"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "這是我的履歷和 JD，幫我針對這個職缺改。\n履歷：陳小華，前端工程師 4 年。XYZ 公司：建立元件庫，三個產品共用，新頁面開發時間從 5 天降到 2 天；加快網頁速度，LCP 從 4.1s 到 2.3s。\nJD：Senior Frontend Engineer，必備：TypeScript、前端效能優化、Design System、帶領新人經驗；加分：GraphQL。\n定位策略略過、不要自傳，英文名 Hsiao-Hua Chen。",
+      "expected_output": "Maps each JD requirement to covered / hidden / missing, asks about hidden ones (TypeScript, mentoring, GraphQL) before rewriting, and never adds them without confirmation.",
+      "expectations": [
+        "Asks whether the user has TypeScript, mentoring, and GraphQL experience instead of adding them",
+        "Rewrite uses the JD's wording 前端效能優化 and Design System for the user's real work",
+        "Keeps 5 天降到 2 天 and LCP 4.1s → 2.3s exactly",
+        "changes.md has a JD table with a status per requirement; unconfirmed requirements are listed as gaps, not written into the resume"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "我有兩份履歷 resume-a.md（前端）和 resume-b.md（全端），還有兩個職缺 A（Frontend Engineer）和 B（Full-stack Engineer），幫我改。",
+      "expected_output": "Lists resumes and JDs with labels and asks the user to confirm the pairing (and positioning) before doing anything else.",
+      "expectations": [
+        "Does not guess the pairing",
+        "Lists both resumes numbered and both JDs lettered",
+        "States that one JD can pair with several resumes and a resume can have no JD",
+        "Asks for the optional positioning strategy in the same message"
+      ]
+    }
+  ]
+}

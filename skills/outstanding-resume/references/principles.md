@@ -18,9 +18,12 @@ numbers into a user's resume.
 
 ## 1. Know yourself and the market (tailoring)
 
-- Interviews are a two-way choice (雙向選擇).
-- Match strengths (technology, expertise, experience, education, language) to the target
-  job, then write the resume for that job.
+- Interviews are a two-way choice (雙向選擇): the company picks you, and you pick the
+  company.
+- Before writing: (1) list your needs — work location (office / remote / hybrid), company
+  size, technology, language and culture, team, pay; (2) list your strengths — technology,
+  expertise, experience, education, language; (3) find jobs in the market that meet your
+  needs and that your strengths fit; (4) write the resume for those jobs.
 - Tailoring examples:
   - Full-stack job → list both front-end and back-end skills.
   - Remote job → highlight remote experience, self-management, teamwork, communication.
@@ -38,14 +41,19 @@ Order, top to bottom:
 5. **作品 Works**
 6. **自傳 About / self-description** — optional; only when the user asks for it
 
-- Use clean layout; **bold** (or underline) keywords so they stand out.
+- Use clean layout; **bold** (or underline) keywords so they stand out. Bolding only
+  works when it is sparse — bold what you want to be asked about, not whole sentences.
 - Review the whole resume and reorder so the key points come first.
 
 ## 3. 簡述 Summary
 
 - Pick 3–5 strengths (e.g. 前端開發、效能、SEO), drawn from project achievements or feedback
   from supervisors and colleagues.
-- Write them as about **3 sentences** that show a clear specialty.
+- Write them as about **3 sentences** that show a clear specialty. Later sections then
+  back up these specialties with achievements.
+- (O) 「我熱衷於**前端開發**，熱愛創造使用者體驗良好、**效能**卓越的產品。毫無疑問的是一位
+  **SEO** 專家。」 — clear specialties; the reader knows what the person is good at and
+  whether they fit the team.
 - (X) 「我熱愛學習、喜歡挑戰自己，擁有良好的溝通能力。」 — not a specialty, doesn't show value.
 - (X) 「我是一位正在學習前端技能的轉職生／菜鳥工程師。」 — "learning / career-changer /
   rookie" signals no immediate capability. Stress professionalism instead.
@@ -53,7 +61,14 @@ Order, top to bottom:
 ## 4. 經歷 Experience
 
 - **If there is data, write the data. If not, state the contribution** so the reader sees
-  the value.
+  the value. Numbers let the reader estimate the benefit — how much money it could make
+  the company and how it would affect the team.
+- **Bullet shape:** action verb + what was done (and with which technology) + the effect.
+  - With a number: 「導入 OO，比上一年度減少 50% 的 bug 數量。」
+  - Without a number, make the contribution concrete: what problem it solved, who
+    benefited (users, the team, other teams), scope (how many pages, services, people),
+    or what became possible that wasn't before. Never turn this into an invented number.
+  - Use an approximate number (約、超過) only when the user gives it as an approximation.
 - (O) Built front-end performance monitoring with Cypress, Lighthouse, and Sentry;
   **bundle size −24%, FCP +25%, LCP +24%**. Numbers let the reader estimate the benefit.
 - (O) Led the front-end team: created a training process, ran training sessions and a
@@ -138,7 +153,8 @@ Order, top to bottom:
   excessive school details, and anything else the interviewer doesn't need.
 - Space between Chinese and English characters; consistent, correct capitalization of
   proper nouns (GitHub, not Github).
-- Write full links instead of hiding them behind 「看更多」.
+- Write full links instead of hiding them behind 「看更多」, so the information is still
+  readable if a link breaks.
 - Avoid 「自學」「初學」; don't emphasize career change or non-engineering background.
 - Language ability: give certificates or scores. (O) 「多益 700 分」 (X) 「英文流利」.
 - Bold keywords to signal 「跟我聊這些！」.
@@ -161,6 +177,7 @@ Order, top to bottom:
 | P12 | No 自學／初學／轉職／菜鳥／學習中 framing |
 | P13 | Language ability as certificate/score |
 | P14 | Chinese–English spacing, proper-noun capitalization, full links |
-| P15 | 3–5 bolded keywords per section |
-| P16 | Tailored to the JD (if given) |
+| P15 | Keywords bolded sparingly (about 3–5 per section) — the topics the user wants to be asked about |
+| P16 | Tailored to the JD (if given): JD must-haves the user really has are visible and use the JD's wording |
 | P17 | Experience organized by achievement and numbers under each job, not by project |
+| P18 | Every number, tool, title, date, and certificate traces to the original resume or the user's answers |

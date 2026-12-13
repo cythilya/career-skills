@@ -57,7 +57,10 @@ Show the diagnosis briefly (3–5 bullets) and confirm it with the user before p
 For each core issue:
 1. State the issue plainly.
 2. Give the principle behind the advice (from `references/principles.md`).
-3. Give 2–4 concrete actions tailored to the user's stage and constraints.
+3. Give 2–4 concrete actions tailored to the user's stage and constraints. Each action
+   says what to do, roughly how much time it takes, and what it produces (a post, a
+   side project, a 1:1 conversation, an updated resume) — 「多學習」「提升能力」 is not an
+   action.
 4. Link the relevant published article when one exists (`references/sources.md`).
 
 Stage matters — adjust using the "By stage" section of the principles.
@@ -88,6 +91,16 @@ using the template in `references/templates.md`:
 - 3-month plan broken down by month, with weekly actions small enough to do a little
   every day
 - Review checkpoints (monthly self-review, quarterly resume update, adjust freely)
+
+Before writing the file, check the plan:
+
+- Every 1-year wish ties to the positioning and is checkable at year end.
+- Every weekly action ties to a gap in the diagnosis, is concrete enough to start today,
+  and the week's actions fit the user's stated time (default about 1 hour a day).
+- The plan respects the user's constraints (time, location, family, money, health); if
+  burnout signals appeared, it is lighter or postponed.
+- Nothing in the plan states a fact about the user, a company, or the market that the
+  user didn't give; open decisions are marked 【待決定：…】.
 
 Then reply with a short summary and the file path. Do not paste the whole file.
 
