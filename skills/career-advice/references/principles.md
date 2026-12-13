@@ -156,10 +156,13 @@ Published articles are listed in `sources.md`.
   | Recruiters | Proactive matching, fairly reliable info, easy to track | Need to vet and keep in touch |
   | Friend referrals | Low trust cost, reliable info and opportunities | — |
 
+- A network is a bonus, not a requirement: if your qualifications are strong enough, it
+  just opens one more door.
 - No socializing required: **do your work well and keep in touch with people worth
   knowing.** Good performance is the precondition for being recommended.
 - It's mutual: recommend others when you can. Keep in touch with people you genuinely
-  admire.
+  admire. Not everyone you want to know will stay in touch — that's fine; trust builds
+  over time.
 - Expand your circle beyond the company: meetups, conferences, 鐵人賽, following
   developers you admire, newsletters and podcasts (light browsing is enough), staying in
   touch with former colleagues.

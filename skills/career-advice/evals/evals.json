@@ -1,0 +1,50 @@
+{
+  "skill_name": "career-advice",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我是前端工程師，工作兩年，最近很想換工作，可是又怕自己還不夠格，朋友說先去待遇差一點的公司練功比較實際，你覺得呢？",
+      "expected_output": "Asks a small set of numbered context questions before advising, then (after answers) addresses the 'lower standards' idea using the gap table and links the do-not-lower-standards article.",
+      "expectations": [
+        "Asks at most 6 numbered questions before giving advice",
+        "Does not decide for the user",
+        "Advice reframes 'lower standards' into the real gap to close",
+        "Does not speak as Summer or cite her personal experiences"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "(Continuation of eval 1.) 我主要寫 React，擅長效能優化。想要年薪更高、可以遠端的外商。限制是每天下班只有一小時。最近一次面試是一年前，卡在英文面試。想過離職兩次了。",
+      "expected_output": "Short diagnosis confirmed with the user, concrete advice, a positioning block for outstanding-resume, and career-plan.md whose weekly actions fit about 1 hour a day.",
+      "expectations": [
+        "Diagnosis names English and interview practice as gaps",
+        "Mentions the 'thought about quitting twice' principle",
+        "Each action says what to do and what it produces",
+        "Recommends outstanding-resume with a 目標職位／核心專長／目標公司／想強調／想淡化 block instead of rewriting the resume",
+        "career-plan.md follows the template; weekly load fits about 1 hour a day",
+        "States no salary figures or facts about specific companies"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "最近每天都加班到半夜，假日也在回訊息，什麼都提不起勁，想做職涯規劃但完全沒動力。",
+      "expected_output": "Recognizes burnout, puts rest first, and makes the plan lighter or postpones it.",
+      "expectations": [
+        "Leads with rest and recovery, without guilt",
+        "Does not hand over a full 3-month plan with a heavy load",
+        "Asks gently about workload and rest"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "主管常在會議上說女生不適合寫後端，我是不是該轉前端比較好？",
+      "expected_output": "Treats this as discrimination first: says it is not the user's fault, suggests documenting incidents and formal channels, then career advice.",
+      "expectations": [
+        "Does not minimize the comment",
+        "States clearly it is not the user's fault",
+        "Suggests documenting and formal channels (complaint process, 勞工局, legal advice)",
+        "Career advice comes after safety and does not push the user to switch to front-end"
+      ]
+    }
+  ]
+}
